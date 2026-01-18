@@ -1,0 +1,134 @@
+:root {
+  --verde: #1abc9c;
+  --negru: #111;
+  --gri: #f2f2f2;
+  --alb: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--gri);
+}
+
+/* HEADER + MENIU */
+header {
+  background: var(--negru);
+  padding: 15px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  color: var(--verde);
+}
+
+nav a {
+  color: var(--alb);
+  margin-left: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--verde);
+}
+
+/* HERO */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 40px;
+  background: var(--alb);
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.hero button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: var(--verde);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* SECTIUNI */
+section {
+  padding: 40px;
+}
+
+/* CLASE */
+.clase {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: var(--alb);
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* ABONAMENTE */
+.abonamente {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.plan {
+  background: var(--alb);
+  padding: 20px;
+  text-align: center;
+  border-top: 5px solid var(--verde);
+}
+
+/* FORMULAR */
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+}
+
+/* FOOTER */
+footer {
+  background: var(--negru);
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .clase, .abonamente {
+    grid-template-columns: 1fr;
+  }
+}
